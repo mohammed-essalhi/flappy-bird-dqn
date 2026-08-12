@@ -1,0 +1,17 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+grid.ipynb
+Rapport de Projet.docx
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Ignore all model checkpoints
+models/*.pth
+# EXCEPTION: Force Git to track the final model
+!models/flappy_dqn_final.pth
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
